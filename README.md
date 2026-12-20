@@ -1,8 +1,18 @@
 # PaintME Rover
 
-A mobile robotic system designed to automate paint mixing and spray painting through a web-based control interface.
+A mobile robotic system designed to automate paint
+mixing and spray painting through a web-based control interface.
 
-Developed as a hardware graduation project at An-Najah National University in 2026 by a two-person team.
+Developed as a hardware graduation project at
+An-Najah National University in 2026 by a two-person team.
+
+<p align="center">
+  <img src="paintme-rover.png" alt="PaintME Rover" width="480">
+</p>
+
+<p align="center">
+  <em>Prototype showcase — digitally enhanced photograph.</em>
+</p>
 
 ## Project Overview
 
