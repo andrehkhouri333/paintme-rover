@@ -57,6 +57,11 @@ The repository currently contains the original browser-based control interface (
 
 Physical control requires a connection to the robot's hardware.
 
+## Project Documentation
+
+- [Technical Project Report (PDF)](Project-Report.pdf)
+- [Project Presentation (PPTX)](Project-Presentation.pptx)
+
 ## Project Information
 
 - **Project:** Hardware Graduation Project
